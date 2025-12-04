@@ -1,0 +1,5 @@
+{
+  "name": "Ranker",
+  "description": "A dynamic ranking board application that allows users to track scores and visualize performance with charts.",
+  "requestFramePermissions": []
+}
